@@ -1,0 +1,12 @@
+[package]
+name = "rust-gui-cli-ollama-client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "*"
+env_logger = "*"
+egui_extras = {version = "*", features = ["all_loaders"]}
+egui_commonmark = {version = "*"}
+ollama-rs = "*"
+tokio = {version="*", features=["full"]}
